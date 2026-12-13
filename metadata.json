@@ -1,0 +1,6 @@
+{
+  "name": "Hair & Glow Salon & Spa",
+  "description": "Hair & Glow Salon & Spa in Belagavi, Karnataka — expert hair styling, Hydra Facials, bridal beauty, and relaxing spa therapies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
